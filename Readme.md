@@ -3,19 +3,6 @@
 
 <br/>
 
-## Catalogue
-- [Declaration](#declaration)
-- [Dependencies](#dependencies)
-- [Build from source](#build)
-- [Install](#install)
-    - [Install with pip](#pip)
-    - [Install with pipenv](#pipenv)
-- [Usage](#usage)
-    - [Examples](#examples)
-- [Link](#link)
-
-<br/>
-
 <span id="declaration"></span>
 
 ## Declaration
