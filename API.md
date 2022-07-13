@@ -1,4 +1,4 @@
-# 1. Constructor
+# Constructor
 
 ## Minio
 `Minio(endpoint, access_key=None, secret_key=None, session_token=None, secure=True, region=None, credentials=None)`
@@ -45,7 +45,7 @@ client = Minio(
 )
 ```
 
-# 2. Bucket operations
+# Bucket operations
 
 ## make_bucket
 `make_bucket(bucket_name, location='us-east-1', object_lock=False)`
@@ -1224,7 +1224,7 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-# 3. Object operations
+# Object operations
 
 ## get_object
 `get_object(bucket_name, object_name, offset=0, length=0, request_headers=None, ssec=None, version_id=None, extra_query_params=None)`
