@@ -1,8 +1,8 @@
-# Asynchronous MinIO Python Client API Reference
+# 1. Constructor
 
-## 1. Constructor
+## Minio
+`Minio(endpoint, access_key=None, secret_key=None, session_token=None, secure=True, region=None, credentials=None)`
 
-### Minio(endpoint, access_key=None, secret_key=None, session_token=None, secure=True, region=None, credentials=None)
 Initializes a new client object.
 
 __Parameters__
@@ -45,11 +45,10 @@ client = Minio(
 )
 ```
 
-## 2. Bucket operations
+# 2. Bucket operations
 
-<a id="make_bucket"></a>
-
-### make_bucket(bucket_name, location='us-east-1', object_lock=False)
+## make_bucket
+`make_bucket(bucket_name, location='us-east-1', object_lock=False)`
 
 Create a bucket with region and object lock.
 
@@ -92,9 +91,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="list_buckets"></a>
-
-### list_buckets()
+## list_buckets
+`list_buckets()`
 
 List information of all accessible buckets.
 
@@ -127,9 +125,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="bucket_exists"></a>
-
-### bucket_exists(bucket_name)
+## bucket_exists
+`bucket_exists(bucket_name)`
 
 Check if a bucket exists.
 
@@ -163,9 +160,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="remove_bucket"></a>
-
-### remove_bucket(bucket_name)
+## remove_bucket
+`remove_bucket(bucket_name)`
 
 Remove an empty bucket.
 
@@ -196,9 +192,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="list_objects"></a>
-
-### list_objects(bucket_name, prefix=None, recursive=False, start_after=None, include_user_meta=False, include_version=False, use_api_v1=False, use_url_encoding_type=True)
+## list_objects
+`list_objects(bucket_name, prefix=None, recursive=False, start_after=None, include_user_meta=False, include_version=False, use_api_v1=False, use_url_encoding_type=True)`
 
 Lists object information of a bucket.
 
@@ -276,9 +271,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="get_bucket_policy"></a>
-
-### get_bucket_policy(bucket_name)
+## get_bucket_policy
+`get_bucket_policy(bucket_name)`
 
 Get bucket policy configuration of a bucket.
 
@@ -316,9 +310,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="set_bucket_policy"></a>
-
-### set_bucket_policy(bucket_name, policy)
+## set_bucket_policy
+`set_bucket_policy(bucket_name, policy)`
 
 Set bucket policy configuration to a bucket.
 
@@ -401,9 +394,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="delete_bucket_policy"></a>
-
-### delete_bucket_policy(bucket_name)
+## delete_bucket_policy
+`delete_bucket_policy(bucket_name)`
 
 Delete bucket policy configuration of a bucket.
 
@@ -434,9 +426,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="get_bucket_notification"></a>
-
-### get_bucket_notification(bucket_name)
+## get_bucket_notification
+`get_bucket_notification(bucket_name)`
 
 Get notification configuration of a bucket.
 
@@ -474,9 +465,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="set_bucket_notification"></a>
-
-### set_bucket_notification(bucket_name, config)
+## set_bucket_notification
+`set_bucket_notification(bucket_name, config)`
 
 Set notification configuration of a bucket.
 
@@ -520,9 +510,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="delete_bucket_notification"></a>
-
-### delete_bucket_notification(bucket_name)
+## delete_bucket_notification
+`delete_bucket_notification(bucket_name)`
 
 Delete notification configuration of a bucket. On success, S3 service stops notification of events previously set of the bucket.
 
@@ -553,9 +542,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="listen_bucket_notification"></a>
-
-### listen_bucket_notification(bucket_name, prefix='', suffix='', events=('s3:ObjectCreated:\*', 's3:ObjectRemoved:\*', 's3:ObjectAccessed:\*'))
+## listen_bucket_notification
+`listen_bucket_notification(bucket_name, prefix='', suffix='', events=('s3:ObjectCreated:\*', 's3:ObjectRemoved:\*', 's3:ObjectAccessed:\*'))`
 
 Listen events of object prefix and suffix of a bucket. Caller should iterate returned iterator to read new events.
 
@@ -599,9 +587,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="get_bucket_encryption"></a>
-
-### get_bucket_encryption(bucket_name)
+## get_bucket_encryption
+`get_bucket_encryption(bucket_name)`
 
 Get encryption configuration of a bucket.
 
@@ -639,9 +626,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="set_bucket_encryption"></a>
-
-### set_bucket_encryption(bucket_name, config)
+## set_bucket_encryption
+`set_bucket_encryption(bucket_name, config)`
 
 Set encryption configuration of a bucket.
 
@@ -676,9 +662,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="delete_bucket_encryption"></a>
-
-### delete_bucket_encryption(bucket_name)
+## delete_bucket_encryption
+`delete_bucket_encryption(bucket_name)`
 
 Delete encryption configuration of a bucket.
 
@@ -709,9 +694,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="get_bucket_versioning"></a>
-
-### get_bucket_versioning(bucket_name)
+## get_bucket_versioning
+`get_bucket_versioning(bucket_name)`
 
 Get versioning configuration of a bucket.
 
@@ -743,9 +727,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="set_bucket_versioning"></a>
-
-### set_bucket_versioning(bucket_name, config)
+## set_bucket_versioning
+`set_bucket_versioning(bucket_name, config)`
 
 Set versioning configuration to a bucket.
 
@@ -779,9 +762,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="delete_bucket_replication"></a>
-
-### delete_bucket_replication(bucket_name)
+## delete_bucket_replication
+`delete_bucket_replication(bucket_name)`
 
 Delete replication configuration of a bucket.
 
@@ -812,9 +794,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="get_bucket_replication"></a>
-
-### get_bucket_replication(bucket_name)
+## get_bucket_replication
+`get_bucket_replication(bucket_name)`
 
 Get replication configuration of a bucket.
 
@@ -850,9 +831,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="set_bucket_replication"></a>
-
-### set_bucket_replication(bucket_name, config)
+## set_bucket_replication
+`set_bucket_replication(bucket_name, config)`
 
 Set replication configuration to a bucket.
 
@@ -909,9 +889,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="delete_bucket_lifecycle"></a>
-
-### delete_bucket_lifecycle(bucket_name)
+## delete_bucket_lifecycle
+`delete_bucket_lifecycle(bucket_name)`
 
 Delete lifecycle configuration of a bucket.
 
@@ -942,9 +921,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="get_bucket_lifecycle"></a>
-
-### get_bucket_lifecycle(bucket_name)
+## get_bucket_lifecycle
+`get_bucket_lifecycle(bucket_name)`
 
 Get lifecycle configuration of a bucket.
 
@@ -981,9 +959,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="set_bucket_lifecycle"></a>
-
-### set_bucket_lifecycle(bucket_name, config)
+## set_bucket_lifecycle
+`set_bucket_lifecycle(bucket_name, config)`
 
 Set lifecycle configuration to a bucket.
 
@@ -1034,9 +1011,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="delete_bucket_tags"></a>
-
-### delete_bucket_tags(bucket_name)
+## delete_bucket_tags
+`delete_bucket_tags(bucket_name)`
 
 Delete tags configuration of a bucket.
 
@@ -1067,9 +1043,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="get_bucket_tags"></a>
-
-### get_bucket_tags(bucket_name)
+## get_bucket_tags
+`get_bucket_tags(bucket_name)`
 
 Get tags configuration of a bucket.
 
@@ -1105,9 +1080,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="set_bucket_tags"></a>
-
-### set_bucket_tags(bucket_name, tags)
+## set_bucket_tags
+`set_bucket_tags(bucket_name, tags)`
 
 Set tags configuration to a bucket.
 
@@ -1144,9 +1118,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="delete_object_lock_config"></a>
-
-### delete_object_lock_config(bucket_name)
+## delete_object_lock_config
+`delete_object_lock_config(bucket_name)`
 
 Delete object-lock configuration of a bucket.
 
@@ -1177,9 +1150,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="get_object_lock_config"></a>
-
-### get_object_lock_config(bucket_name)
+## get_object_lock_config
+`get_object_lock_config(bucket_name)`
 
 Get object-lock configuration of a bucket.
 
@@ -1215,9 +1187,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="set_object_lock_config"></a>
-
-### set_object_lock_config(bucket_name, config)
+## set_object_lock_config
+`set_object_lock_config(bucket_name, config)`
 
 Set object-lock configuration to a bucket.
 
@@ -1253,11 +1224,10 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-## 3. Object operations
+# 3. Object operations
 
-<a id="get_object"></a>
-
-### get_object(bucket_name, object_name, offset=0, length=0, request_headers=None, ssec=None, version_id=None, extra_query_params=None)
+## get_object
+`get_object(bucket_name, object_name, offset=0, length=0, request_headers=None, ssec=None, version_id=None, extra_query_params=None)`
 
 Gets data from offset to length of an object. Returned response should be closed after use to release network resources. To reuse the connection, it's required to call `response.release()` explicitly.
 
@@ -1332,9 +1302,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="select_object_content"></a>
-
-### select_object_content(bucket_name, object_name, request)
+## select_object_content
+`select_object_content(bucket_name, object_name, request)`
 
 Select content of an object by SQL expression.
 
@@ -1388,9 +1357,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="fget_object"></a>
-
-### fget_object(bucket_name, object_name, file_path, request_headers=None, ssec=None, version_id=None, extra_query_params=None, tmp_file_path=None)
+## fget_object
+`fget_object(bucket_name, object_name, file_path, request_headers=None, ssec=None, version_id=None, extra_query_params=None, tmp_file_path=None)`
 Downloads data of an object to file.
 
 __Parameters__
@@ -1450,9 +1418,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="copy_object"></a>
-
-### copy_object(bucket_name, object_name, source, sse=None, metadata=None, tags=None, retention=None, legal_hold=False, metadata_directive=None, tagging_directive=None)
+## copy_object
+`copy_object(bucket_name, object_name, source, sse=None, metadata=None, tags=None, retention=None, legal_hold=False, metadata_directive=None, tagging_directive=None)`
 
 Create an object by server-side copying data from another object. In this API maximum supported source object size is 5GiB.
 
@@ -1533,9 +1500,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="compose_object"></a>
-
-### compose_object(bucket_name, object_name, sources, sse=None, metadata=None, tags=None, retention=None, legal_hold=False)
+## compose_object
+`compose_object(bucket_name, object_name, sources, sse=None, metadata=None, tags=None, retention=None, legal_hold=False)`
 
 Create an object by combining data from different source objects using server-side copy.
 
@@ -1615,9 +1581,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="put_object"></a>
-
-### put_object(bucket_name, object_name, data, length, content_type="application/octet-stream", metadata=None, sse=None, progress=False, part_size=0, num_parallel_uploads=3, tags=None, retention=None, legal_hold=False)
+## put_object
+`put_object(bucket_name, object_name, data, length, content_type="application/octet-stream", metadata=None, sse=None, progress=False, part_size=0, num_parallel_uploads=3, tags=None, retention=None, legal_hold=False)`
 
 Uploads data from a stream to an object in a bucket.
 
@@ -1784,9 +1749,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="fput_object"></a>
-
-### fput_object(bucket_name, object_name, file_path, content_type="application/octet-stream", metadata=None, sse=None, progress=False,  part_size=0, num_parallel_uploads=3,, tags=None, retention=None, legal_hold=False)
+## fput_object
+`fput_object(bucket_name, object_name, file_path, content_type="application/octet-stream", metadata=None, sse=None, progress=False,  part_size=0, num_parallel_uploads=3,, tags=None, retention=None, legal_hold=False)`
 
 Uploads data from a file to an object in a bucket.
 
@@ -1935,9 +1899,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="stat_object"></a>
-
-### stat_object(bucket_name, object_name, ssec=None, version_id=None, extra_query_params=None)
+## stat_object
+`stat_object(bucket_name, object_name, ssec=None, version_id=None, extra_query_params=None)`
 
 Get object information and metadata of an object.
 
@@ -2010,9 +1973,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="remove_object"></a>
-
-### remove_object(bucket_name, object_name, version_id=None)
+## remove_object
+`remove_object(bucket_name, object_name, version_id=None)`
 
 Remove an object.
 
@@ -2054,9 +2016,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="remove_objects"></a>
-
-### remove_objects(bucket_name, delete_object_list, bypass_governance_mode=False)
+## remove_objects
+`remove_objects(bucket_name, delete_object_list, bypass_governance_mode=False)`
 
 Remove multiple objects.
 
@@ -2120,9 +2081,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="delete_object_tags"></a>
-
-### delete_object_tags(bucket_name, object_name, version_id=None)
+## delete_object_tags
+`delete_object_tags(bucket_name, object_name, version_id=None)`
 
 Delete tags configuration of an object.
 
@@ -2155,9 +2115,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="get_object_tags"></a>
-
-### get_object_tags(bucket_name, object_name, version_id=None)
+## get_object_tags
+`get_object_tags(bucket_name, object_name, version_id=None)`
 
 Get tags configuration of an object.
 
@@ -2195,9 +2154,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="set_object_tags"></a>
-
-### set_object_tags(bucket_name, object_name, tags, version_id=None)
+## set_object_tags
+`set_object_tags(bucket_name, object_name, tags, version_id=None)`
 
 Set tags configuration to an object.
 
@@ -2236,9 +2194,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="enable_object_legal_hold"></a>
-
-### enable_object_legal_hold(bucket_name, object_name, version_id=None)
+## enable_object_legal_hold
+`enable_object_legal_hold(bucket_name, object_name, version_id=None)`
 
 Enable legal hold on an object.
 
@@ -2271,9 +2228,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="disable_object_legal_hold"></a>
-
-### disable_object_legal_hold(bucket_name, object_name, version_id=None)
+## disable_object_legal_hold
+`disable_object_legal_hold(bucket_name, object_name, version_id=None)`
 
 Disable legal hold on an object.
 
@@ -2306,9 +2262,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="is_object_legal_hold_enabled"></a>
-
-### is_object_legal_hold_enabled(bucket_name, object_name, version_id=None)
+## is_object_legal_hold_enabled
+`is_object_legal_hold_enabled(bucket_name, object_name, version_id=None)`
 
 Returns true if legal hold is enabled on an object.
 
@@ -2344,9 +2299,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="get_object_retention"></a>
-
-### get_object_retention(bucket_name, object_name, version_id=None)
+## get_object_retention
+`get_object_retention(bucket_name, object_name, version_id=None)`
 
 Get retention information of an object.
 
@@ -2387,9 +2341,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="set_object_retention"></a>
-
-### set_object_retention(bucket_name, object_name, config, version_id=None)
+## set_object_retention
+`set_object_retention(bucket_name, object_name, config, version_id=None)`
 
 Set retention information to an object.
 
@@ -2428,9 +2381,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="presigned_get_object"></a>
-
-### presigned_get_object(bucket_name, object_name, expires=timedelta(days=7), response_headers=None, request_date=None, version_id=None, extra_query_params=None, change_host=None)
+## presigned_get_object
+`presigned_get_object(bucket_name, object_name, expires=timedelta(days=7), response_headers=None, request_date=None, version_id=None, extra_query_params=None, change_host=None)`
 
 Get presigned URL of an object to download its data with expiry time and custom request parameters.
 
@@ -2504,9 +2456,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="presigned_put_object"></a>
-
-### presigned_put_object(bucket_name, object_name, expires=timedelta(days=7), change_host=None)
+## presigned_put_object
+`presigned_put_object(bucket_name, object_name, expires=timedelta(days=7), change_host=None)`
 
 Get presigned URL of an object to upload data with expiry time and custom request parameters.
 
@@ -2574,9 +2525,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="presigned_post_policy"></a>
-
-### presigned_post_policy(policy)
+## presigned_post_policy
+`presigned_post_policy(policy)`
 
 Get form-data of PostPolicy of an object to upload its data using POST method.
 
@@ -2629,9 +2579,8 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-<a id="get_presigned_url"></a>
-
-### get_presigned_url(method, bucket_name, object_name, expires=timedelta(days=7), response_headers=None, request_date=None, version_id=None, extra_query_params=None, change_host=None)
+## get_presigned_url
+`get_presigned_url(method, bucket_name, object_name, expires=timedelta(days=7), response_headers=None, request_date=None, version_id=None, extra_query_params=None, change_host=None)`
 
 Get presigned URL of an object for HTTP method, expiry time and custom request parameters.
 

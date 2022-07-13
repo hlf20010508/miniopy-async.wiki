@@ -1,22 +1,16 @@
-<span id="declaration"></span>
-
-## Declaration
+# Declaration
 - This project is based on Huseyn Mashadiyev's [minio-async](https://github.com/HuseynMashadiyev/minio-async/tree/78128443f7ce9618191e1155689b47507df67bb1) 1.0.0.
 - This project has fixed some bugs of minio-async and added some new functions.
 - Miniopy-async 1.2 has been pulled request to minio-async.
 
 <br/>
 
-<span id="dependencies"></span>
-
-## Dependencies
+# Dependencies
 - Python>3.6
 
 <br/>
 
-<span id="build"></span>
-
-## Build from source
+# Build from source
 ```sh
 git clone -b miniopy-async https://github.com/hlf20010508/miniopy-async.git
 cd minio-async
@@ -25,13 +19,9 @@ python setup.py install
 
 <br/>
 
-<span id="install"></span>
+# Install
 
-## Install
-
-<span id="pip"></span>
-
-### Install with pip
+## Install with pip
 
 PyPI
 ```sh
@@ -43,9 +33,7 @@ Github Repository
 pip install git+https://github.com/hlf20010508/miniopy-async.git
 ```
 
-<span id="pipenv"></span>
-
-### Install with pipenv
+## Install with pipenv
 
 PyPI
 ```sh
@@ -59,16 +47,12 @@ pipenv install git+https://github.com/hlf20010508/miniopy-async.git#egg=miniopy-
 
 <br/>
 
-<span id="usage"></span>
-
-## Usage
+# Usage
 ```python
 import miniopy_async
 ```
 
-<span id="examples"></span>
-
-### Examples
+## Examples
 ```python
 from miniopy_async import Minio
 import asyncio
@@ -121,8 +105,6 @@ Refer documents in <a href="https://github.com/hlf20010508/miniopy-async/tree/ma
 
 <br/>
 
-<span id="link"></span>
-
-## Link
+# Link
 - <a href="https://pypi.org/project/miniopy-async/">miniopy-async</a> on PyPI
 - <a href="https://github.com/hlf20010508/miniopy-async">miniopy-async</a> on Github
