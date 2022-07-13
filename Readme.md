@@ -1,8 +1,3 @@
-# miniopy-async
-> Asynchronous MinIO Python Client API
-
-<br/>
-
 <span id="declaration"></span>
 
 ## Declaration
