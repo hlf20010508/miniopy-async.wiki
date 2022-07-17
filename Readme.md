@@ -1,28 +1,20 @@
-# Declaration
+## Declaration
 - This project is based on Huseyn Mashadiyev's [minio-async](https://github.com/HuseynMashadiyev/minio-async/tree/78128443f7ce9618191e1155689b47507df67bb1) 1.0.0.
-- This project has fixed some bugs of minio-async and added some new functions.
-- Miniopy-async 1.2 has been pulled request to minio-async.
+- This project has fixed some bugs of minio-async and added some new features.
+- Miniopy-async 1.2 has been pulled requests to minio-async.
 
-<br/>
-
-# Dependencies
+## Minimum Requirements
 - Python>3.6
 
-<br/>
-
-# Build from source
+## Build from source
 ```sh
 git clone https://github.com/hlf20010508/miniopy-async.git
 cd miniopy-async
 python setup.py install
 ```
 
-<br/>
-
-# Install
-
-## Install with pip
-
+## Installation
+### Install with pip
 PyPI
 ```sh
 pip install miniopy-async
@@ -33,8 +25,7 @@ Github Repository
 pip install git+https://github.com/hlf20010508/miniopy-async.git
 ```
 
-## Install with pipenv
-
+### Install with pipenv
 PyPI
 ```sh
 pipenv install miniopy-async
@@ -45,15 +36,8 @@ Github Repository
 pipenv install git+https://github.com/hlf20010508/miniopy-async.git#egg=miniopy-async
 ```
 
-<br/>
-
-# Usage
-```python
-import miniopy_async
-```
-
-## Examples
-```python
+## Quick Start
+```py
 from miniopy_async import Minio
 import asyncio
 
@@ -73,7 +57,7 @@ loop.run_until_complete(main())
 loop.close()
 ```
 
-```python
+```py
 from sanic import Sanic
 from miniopy_async import Minio
 
@@ -99,12 +83,6 @@ async def download(request):
     return redirect(url)
 ```
 
-Check more examples in <a href="https://github.com/hlf20010508/miniopy-async/tree/master/examples">examples</a>
-
-Refer documents in <a href="https://github.com/hlf20010508/miniopy-async/tree/master/docs">docs</a>
-
-<br/>
-
-# Link
-- <a href="https://pypi.org/project/miniopy-async/">miniopy-async</a> on PyPI
-- <a href="https://github.com/hlf20010508/miniopy-async">miniopy-async</a> on Github
+## More References
+- <a href="https://github.com/hlf20010508/miniopy-async/wiki/API">Python Client API Reference</a>  
+- <a href="https://github.com/hlf20010508/miniopy-async/tree/master/examples">Examples</a>
